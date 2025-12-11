@@ -94,7 +94,7 @@ Hey there! Welcome to my profile! I'm **revanth_gaddam**, a coding enthusiast wi
 ## 📫 Get in Touch  
 Let’s connect and explore opportunities!  
 
-🔗 [LinkedIn](#) *(www.linkedin.com/in/revanthgaddam)*  
+🔗 [LinkedIn](#) *(www.linkedin.com/in/revanthgaddam25)*  
 
 🙏 Thanks for visiting!  
 Feel free to explore my repositories, reach out for collaboration, or just say hi!  
